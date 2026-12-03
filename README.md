@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3330 – Tiny Squirrels](https://xkcd.com/3330)
+### [#3332 – Dark Water](https://xkcd.com/3332)
 ![Latest XKCD](latest-xkcd.png)
-> It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.
-_Last updated: 2026-11-28 15:52 UTC_
+> The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.
+_Last updated: 2026-12-03 08:23 UTC_
 EOF

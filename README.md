@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3336 – Bank Exchange](https://xkcd.com/3336)
+### [#3337 – Helicopter Tree Trimming](https://xkcd.com/3337)
 ![Latest XKCD](latest-xkcd.png)
-> Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.
-_Last updated: 2026-12-12 22:47 UTC_
+> While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.
+_Last updated: 2026-12-15 02:56 UTC_
 EOF

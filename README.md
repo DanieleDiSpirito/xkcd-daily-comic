@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3337 – Helicopter Tree Trimming](https://xkcd.com/3337)
+### [#3338 – Internet Friends](https://xkcd.com/3338)
 ![Latest XKCD](latest-xkcd.png)
-> While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.
-_Last updated: 2026-12-15 02:56 UTC_
+> Hello, internet friends.
+_Last updated: 2026-12-17 13:52 UTC_
 EOF

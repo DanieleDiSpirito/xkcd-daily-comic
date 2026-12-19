@@ -1,1 +1,1 @@
-Hello, internet friends.
+I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!

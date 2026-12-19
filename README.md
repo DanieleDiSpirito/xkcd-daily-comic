@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3338 – Internet Friends](https://xkcd.com/3338)
+### [#3339 – Monthly](https://xkcd.com/3339)
 ![Latest XKCD](latest-xkcd.png)
-> Hello, internet friends.
-_Last updated: 2026-12-17 13:52 UTC_
+> I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!
+_Last updated: 2026-12-19 12:50 UTC_
 EOF

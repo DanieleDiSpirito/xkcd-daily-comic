@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3339 – Monthly](https://xkcd.com/3339)
+### [#3340 – Landing Rockets](https://xkcd.com/3340)
 ![Latest XKCD](latest-xkcd.png)
-> I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!
-_Last updated: 2026-12-19 12:50 UTC_
+> It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.
+_Last updated: 2026-12-22 14:41 UTC_
 EOF

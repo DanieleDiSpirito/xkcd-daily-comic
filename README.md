@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3340 – Landing Rockets](https://xkcd.com/3340)
+### [#3341 – Observatory](https://xkcd.com/3341)
 ![Latest XKCD](latest-xkcd.png)
-> It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.
-_Last updated: 2026-12-22 14:41 UTC_
+> And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.
+_Last updated: 2026-12-24 14:29 UTC_
 EOF

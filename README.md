@@ -1,6 +1,6 @@
 # XKCD of the Day
-### [#3341 – Observatory](https://xkcd.com/3341)
+### [#3342 – Triple Slit Experiment](https://xkcd.com/3342)
 ![Latest XKCD](latest-xkcd.png)
-> And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.
-_Last updated: 2026-12-24 14:29 UTC_
+> Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.
+_Last updated: 2026-12-26 13:51 UTC_
 EOF
